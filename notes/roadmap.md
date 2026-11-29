@@ -1,478 +1,459 @@
-# 🚀 DotNet Roadmap
+# 🚀 The .NET 11-Ready Engineering Roadmap
+## From Student to Software Engineer to AI Solutions Architect
+### A Transflower Mentor's Perspective
 
-## From Student to AI Solutions Architect – The Journey of a Modern .NET Developer
+One day, a student asked me:
 
-Many students ask me, **"Sir, there are so many technologies in .NET. Where should I start?"**
+**Student:** Sir, there are so many technologies in .NET. C#, ASP.NET Core, Entity Framework, Microservices, Docker, Kubernetes, React, AI Agents... Where should I start?
 
-My answer is always the same. **Don't learn technologies. Learn how software is built.**
+**Mentor:** Before I answer, let me ask you something. Have you ever seen an architect construct a building without drawing a blueprint?
 
-Technologies will change.
+**Student:** No, Sir.
 
-Engineering principles will remain.
+**Mentor:** Then why do you want to start building software without understanding how to think, design and solve problems?
 
-At Transflower, we don't train students to become "C# programmers." We mentor them to become **Software Engineers who can solve business problems.** Let me show you the journey.
+Remember one thing:
 
+**Don't learn technologies. Learn how software is engineered.**
 
-### 🏗️ Stage 1 – Learn to Think Like a Programmer
+Technologies will change. Frameworks will evolve. AI tools will become more powerful. But problem-solving, logical thinking, data structures, architecture, debugging and engineering judgement will remain valuable. At Transflower, we don't train students merely to become C# programmers.
 
-Before writing beautiful code, you must learn to think logically. This stage is not about .NET. It is about developing your engineering mindset.
+**We mentor them to become software engineers who can solve real-world business problems.**
 
-Learn:
+Let's understand the journey.
 
-* Problem Solving
-* Algorithms
-* Flowcharts
-* Pseudocode
-* Time Complexity
-* Basic Data Structures
-* Debugging
-* Computational Thinking
+## 🏗️ Stage 1 — Learn to Think Before You Code
 
-Imagine an architect. Before constructing a building, does the architect start laying bricks?  No. The architect first creates the blueprint. Programming begins inside your mind before it appears on your screen.
-
-
-### 💻 Stage 2 – Master the C# Language
-
-Now you have a strong foundation. It is time to learn your engineering tool. C# is not just syntax. It is the language through which you communicate with the .NET platform.
-
-Master:
-
-* Variables
-* Data Types
-* Operators
-* Control Statements
-* Methods
-* Arrays
-* Structures
-* Classes
-* Objects
-* OOP
-* Collections
-* Delegates
-* Events
-* LINQ
-* Generics
-* Async Programming
-* Exception Handling
-
-At this stage you should stop copying code. Start writing your own solutions.
-
-
-### ⚙️ Stage 3 – Understand the .NET Platform
-
-Many students think C# and .NET are the same. They are not. C# is the language. .NET is the platform. Learn how your application actually runs.
-
-Understand:
-
-* CLR
-* Runtime
-* Garbage Collection
-* Assemblies
-* NuGet Packages
-* Dependency Injection
-* Configuration
-* Logging
-
-A professional engineer understands what happens behind the scenes.
-
-
-### 🌐 Stage 4 – Build Web Applications
-
-Businesses don't buy C# classes. They buy software. Now learn ASP.NET Core. Build applications that users can actually use.
+**Mentor:** Student, before learning C#, learn how to solve a problem. Imagine a farmer preparing a field. Before sowing seeds, the farmer understands the soil, weather, water and season. Software development is similar. Before writing code, understand the problem.
 
 Learn:
 
-* MVC
-* Minimal APIs
-* REST APIs
-* Middleware
-* Dependency Injection
-* Authentication
-* Authorization
-* JWT
-* Identity
+- Computational Thinking
+- Logical Reasoning
+- Problem Solving
+- Algorithms
+- Flowcharts
+- Pseudocode
+- Data Structures
+- Time Complexity
+- Debugging
 
-Now your software can communicate with browsers and mobile apps.
+**Mentor's advice:**
 
+Learn to draw flowcharts before writing code. Learn to think before you prompt AI. A developer who cannot explain the problem will struggle to validate an AI-generated solution.
 
-### 🗄️ Stage 5 – Learn Data Engineering
+ 
 
-Every application stores information such as Customers, Products, Orders, Policies, Payments, Claims.
+## 💻 Stage 2 — Master Programming and C#
 
-Learn:
+**Student:** Sir, should I start directly with ASP.NET Core?
 
-* SQL Server
-* Database Design
-* Relationships
-* Stored Procedures
-* Views
-* Indexing
-* Entity Framework Core
-* LINQ
-* Migrations
+**Mentor:** Not yet. First learn the language through which you will communicate with the .NET platform.
 
-A software engineer must understand both code and data.
+Learn C#:
 
+- Variables and Data Types
+- Operators and Control Statements
+- Methods and Arrays
+- Classes and Objects
+- Object-Oriented Programming
+- Collections and Generics
+- Delegates and Events
+- LINQ
+- Exception Handling
+- Asynchronous Programming
+- Interfaces and Abstraction
 
-### 🏢 Stage 6 – Think Like an Enterprise Developer
+Don't just memorize syntax. Build small programs. Make mistakes. Debug them. Understand why a class exists, why an interface is useful, and why abstraction matters.
 
-This is where students become professionals. Small applications become enterprise systems.
+**Remember:** C# is your programming language. Your problem-solving ability is your real engineering strength.
 
-Learn:
+ 
 
-* SOLID Principles
-* Clean Architecture
-* Repository Pattern
-* Unit of Work
-* Design Patterns
-* Domain-Driven Design (DDD)
-* CQRS
-* Unit Testing
-* Integration Testing
+## ⚙️ Stage 3 — Understand the .NET Platform
 
-Now you begin designing maintainable software rather than simply making it work.
+**Student:** Sir, is C# the same as .NET?
 
-
-
-### ☁️ Stage 7 – Build Distributed Systems
-
-Modern applications are not one big executable. They are collections of services.
+**Mentor:** No. C# is a language. .NET is a development platform and runtime ecosystem. Understand what happens when you execute a C# application.
 
 Learn:
 
-* gRPC
-* RabbitMQ
-* Kafka
-* SignalR
-* Background Services
-* Caching
-* Redis
+- CLR
+- Runtime
+- Intermediate Language
+- JIT Compilation
+- Garbage Collection
+- Assemblies
+- NuGet
+- Dependency Injection
+- Configuration
+- Logging
 
-Now your software becomes scalable.
+A professional developer should understand what happens behind the scenes. Don't simply ask, "How do I execute this program?" Ask, "How does the runtime execute my program?"
 
-### ☁️ Stage 8 – Move to the Cloud
+ 
 
-Today's applications live in the cloud.
+## 🌐 Stage 4 — Build Business Applications Using ASP.NET Core
 
-Learn:
+**Mentor:** Now you are ready to build applications that solve business problems.
 
-* Docker
-* Kubernetes
-* Azure
-* AWS
-* Cloud Storage
-* Load Balancing
-* Scaling
-* Monitoring
-
-Deployment is now part of software engineering.
-
-
-### 🔄 Stage 9 – Learn DevOps
-
-Writing code is only half the job. The other half is delivering software safely.
-
-Master:
-
-* Git
-* GitHub
-* Branching Strategies
-* Pull Requests
-* CI/CD
-* GitHub Actions
-* Azure DevOps
-* Jenkins
-* Infrastructure as Code
-
-Now you understand the software delivery pipeline.
-
-### 🎨 Stage 10 – Learn Frontend Development
-
-Users never see your backend. They experience your user interface.
+Imagine an E-Commerce company. It needs to manage customers, products, orders and payments. How would you build that application? Start with ASP.NET Core.
 
 Learn:
 
-* HTML
-* CSS
-* JavaScript
-* TypeScript
-* React
-* Blazor (Optional)
+- HTTP Fundamentals
+- MVC
+- Minimal APIs
+- REST APIs
+- Middleware
+- Routing
+- Dependency Injection
+- Authentication
+- Authorization
+- JWT
+- Identity
 
-Now you can build complete full-stack applications.
+Understand the request-response lifecycle. Build a Product API. Then build an Order API. Don't jump into microservices when you cannot explain how a simple API works.
 
+ 
 
-### 🤖 Stage 11 – Become an AI Developer
+## 🗄️ Stage 5 — Understand Data Before ORM
 
-Artificial Intelligence is becoming part of every software product. Do not fear AI. Learn how to build with it.
+**Student:** Sir, can I directly use Entity Framework Core?
+
+**Mentor:** You can, but first understand the database.
+
+Imagine an E-Commerce application. Where will customers, products, orders and payments be stored?
+
+Learn SQL before ORM.
 
 Study:
 
-* Large Language Models (LLMs)
-* Prompt Engineering
-* Semantic Kernel
-* Microsoft.Extensions.AI
-* OpenAI APIs
-* Local LLMs
-* Retrieval-Augmented Generation (RAG)
-* Model Context Protocol (MCP)
-* AI Agents
+- Relational Database Concepts
+- SQL Server
+- Database Design
+- Primary and Foreign Keys
+- Joins
+- Relationships
+- Stored Procedures
+- Views
+- Indexing
+- Transactions
+- Query Optimization
+- Entity Framework Core
+- LINQ and Migrations
 
-The future belongs to engineers who combine software engineering with AI.
+Remember:
 
+ORM is an abstraction over database operations. If you don't understand SQL, you may struggle to understand what your ORM is actually doing. Learn SQL before NoSQL. Understand structured data before exploring alternative data models.
+ 
 
-### 🏥 Stage 12 – Build Real Business Projects
+## 🏢 Stage 6 — Think Like an Enterprise Developer
 
-Knowledge without projects has little value. Build applications like:
+**Student:** Sir, my application works. Is that enough?
 
-* Insurance Management System
-* Hospital Management System
-* Banking Application
-* ERP
-* CRM
-* E-Commerce Platform
-* Inventory Management
-* Learning Management System
-* AI Assistant
-* Smart Enterprise Dashboard
+**Mentor:** No. Making software work is one thing. Making software maintainable is another. A small application may have five classes. An enterprise application may have hundreds of components and multiple teams working together.
 
-Projects transform concepts into confidence.
+Learn:
 
-### 🧠 Stage 13 – Learn System Design
+- SOLID Principles
+- Clean Architecture
+- Repository Pattern
+- Unit of Work
+- Design Patterns
+- Domain-Driven Design
+- CQRS
+- Unit Testing
+- Integration Testing
 
-Now start thinking beyond coding. Ask questions like:
+Understand separation of concerns. Learn to identify responsibilities. Don't create unnecessary layers just because an architecture diagram contains them.
 
-* How will one million users access this application?
-* How do we scale?
-* How do we secure data?
-* How do services communicate?
-* How do we ensure high availability?
+**Good architecture solves real problems. It is not decoration.**
+
+ 
+
+## 🌍 Stage 7 — Understand Distributed Systems
+
+**Mentor:** Now imagine that your E-Commerce business has millions of customers. Product management, order processing, payment processing and notification services may need to communicate across different application boundaries. Learn:
+
+- HTTP Communication
+- gRPC
+- RabbitMQ
+- Kafka
+- SignalR
+- Background Services
+- Caching
+- Redis
+- Distributed Transactions
+- Resilience Patterns
+
+First understand how two applications communicate. Then understand asynchronous messaging. Learn how to handle failures, retries, duplicate messages and eventual consistency. Don't introduce distributed systems simply because they are trending. Introduce them when the business problem requires them.
+ 
+
+## ☁️ Stage 8 — Enter Cloud-Native Engineering
+
+**Student:** Sir, my application works on my laptop. How do I make it available to customers?
+
+**Mentor:** Welcome to deployment engineering!
+
+Learn:
+
+- Linux Fundamentals
+- Networking
+- Docker
+- Containers
+- Kubernetes
+- Azure
+- AWS
+- Cloud Storage
+- Load Balancing
+- Scaling
+- Monitoring
+
+Remember:
+
+Learn Linux before Docker.
+
+Learn Networking before Cloud Services.
+
+Understand the operating environment before deploying applications into it.
+
+An application is not complete simply because it runs on your development machine.
+
+It becomes a solution when users can access it reliably.
+
+---
+
+## 🔄 Stage 9 — Learn DevOps and Continuous Delivery
+
+**Mentor:** How does your code reach production?
+
+Learn:
+
+- Git
+- GitHub
+- Branching Strategies
+- Pull Requests
+- Code Reviews
+- CI/CD
+- GitHub Actions
+- Azure DevOps
+- Jenkins
+- Infrastructure as Code
+
+Learn Git before Jenkins.
+
+Understand the software delivery lifecycle.
+
+A professional developer must understand not only how to write code, but also how to collaborate, integrate, test and deliver it.
+
+ 
+
+## 🎨 Stage 10 — Become a Full-Stack Developer
+
+**Student:** Sir, I have built the backend. How will users interact with it?
+
+**Mentor:** Through the frontend.
+
+Learn the technologies in their natural progression:
+
+1. HTML
+2. CSS
+3. JavaScript
+4. TypeScript
+5. React
+6. Component Architecture
+7. Microfrontends
+
+Explore Blazor as another option in the .NET ecosystem. Understand how browsers work, how APIs communicate with frontends, and how reusable components are designed. Don't learn React without understanding JavaScript. Don't learn TypeScript without understanding JavaScript fundamentals. Learn the foundation before the abstraction.
+ 
+
+## 🤖 Stage 11 — Become an AI-Enabled .NET Engineer
+
+**Student:** Sir, will AI replace software developers?
+
+**Mentor:** AI will change how developers work. But remember, generating code is not the same as engineering a solution.
+
+Don't just use AI. Learn how to build with AI.
+
+Explore:
+
+**LLM Fundamentals**
+- Large Language Models
+- Tokens and Context Windows
+- Embeddings
+- Structured Outputs
+- Model Selection
+
+**AI-Assisted Development**
+- ChatGPT
+- GitHub Copilot
+- AI Code Reviews
+- AI-Assisted Debugging
+- Code Generation
+- Test Generation
+- Context Engineering
+
+**AI Application Development**
+- OpenAI APIs
+- Microsoft.Extensions.AI
+- Semantic Kernel
+- Local LLMs
+- Retrieval-Augmented Generation
+- Vector Databases
+- Model Context Protocol
+- AI Agents
+- Agentic Workflows
+
+**AI Engineering Quality**
+- Evaluation
+- Guardrails
+- Security
+- Observability
+- Human Approval
+- Cost and Performance Management
+
+Learn to think before you prompt.
+
+Learn to validate before you trust AI-generated code.
+
+Learn to understand before you deploy.
+
+**AI should amplify your engineering ability, not replace your engineering judgement.**
+
+ 
+
+## 🏥 Stage 12 — Build Real Business Solutions
+
+**Mentor:** Now stop collecting technologies. Start building solutions.
+
+Choose a business domain.
+
+Build applications such as:
+
+- Insurance Management System
+- Hospital Management System
+- Banking Application
+- ERP
+- CRM
+- E-Commerce Platform
+- Inventory Management
+- Learning Management System
+- AI Assistant
+- Intelligent Enterprise Dashboard
+
+Understand the business problem.
+
+Identify users.
+
+Gather requirements.
+
+Design the solution.
+
+Develop the application.
+
+Test it.
+
+Deploy it.
+
+Collect feedback.
+
+Improve it.
+
+A project is not just a collection of CRUD operations.
+
+It is an opportunity to understand how businesses actually work.
+
+ 
+
+## 🧠 Stage 13 — Develop System Design and Architecture Skills
+
+**Student:** Sir, how do I become a Solution Architect?
+
+**Mentor:** Start thinking beyond individual classes and methods.
+
+Ask yourself:
+
+- How will one million users access this application?
+- What happens when the database becomes unavailable?
+- How will we scale?
+- How will services communicate?
+- How do we protect customer information?
+- How will we monitor production?
+- How will we recover from failures?
+- What are the trade-offs of our architecture?
 
 Study:
 
-* High-Level Design (HLD)
-* Low-Level Design (LLD)
-* Scalability
-* Caching
-* Messaging
-* Microservices
-* Security
-* Observability
+- High-Level Design
+- Low-Level Design
+- Scalability
+- Caching
+- Messaging
+- Microservices
+- Security
+- Observability
+- Performance Engineering
+- Cloud Architecture
 
-Now you begin thinking like a Solution Architect.
+A Solution Architect is not someone who knows every technology.
 
-## 🚀 Final Destination
+A Solution Architect is someone who can select appropriate technologies to solve business problems.
 
-Your career journey may look like this:
+# 🚀 The Next Generation: .NET 10 and .NET 11
 
-```
-Student
-      │
-      ▼
-Programmer
-      │
-      ▼
-Junior .NET Developer
-      │
-      ▼
-Software Engineer
-      │
-      ▼
-Senior Software Engineer
-      │
-      ▼
-Technical Lead
-      │
-      ▼
-Solution Architect
-      │
-      ▼
-Cloud Architect
-      │
-      ▼
-AI Solutions Architect
-```
+As we move through the .NET 10 generation and prepare for .NET 11, our engineering focus should include:
 
-## 🌱 The Transflower Mentor Message
+- Runtime and JIT performance
+- Modern C# language capabilities
+- Memory management
+- Cross-platform application development
+- ASP.NET Core
+- Blazor and .NET MAUI
+- Cloud-native development
+- Containers and Kubernetes
+- Distributed Systems
+- Observability
+- AI-enabled applications
 
-Never chase technologies because they are trending. Instead, understand **how software is engineered**, **how businesses operate**, and **how technology solves real-world problems**. Every topic you learn should answer one question:
+Don't confuse a .NET release with the entire evolution of software engineering. Many of these capabilities already exist in the .NET ecosystem. New releases continue to improve the platform. Learn the engineering concepts. Then understand what each new release brings.
 
-> **"How does this help me build better software for people?"**
+# 🌱 The Transflower Mentor Message
 
-That is the mindset of a professional engineer.
+Student, let me leave you with a few reminders:
 
-Remember, success doesn't come from knowing the most frameworks. It comes from mastering fundamentals, building meaningful projects, collaborating with teams, and continuously learning. Technologies will evolve, but an engineer who understands principles will always be able to adapt.
+- Learn SQL before ORM.
+- Learn Git before Jenkins.
+- Learn SQL before NoSQL.
+- Learn CSS before Tailwind.
+- Learn Linux before Docker.
+- Learn REST before GraphQL.
+- Learn JavaScript before TypeScript.
+- Learn HTML before JavaScript.
+- Learn Networking before Cloud Services.
+- Learn Monolith before Modular Monolith.
+- Learn Flowcharts before Code.
+- Learn to Think before you Prompt.
+
+Don't become a technology collector.
+
+Become a problem solver.
+
+Don't become dependent on frameworks.
+
+Understand the principles behind them.
+
+Don't ask AI to do all your thinking.
+
+Use AI to challenge and improve your thinking.
+
+**Technology changes. Fundamentals remain. Engineering judgement compounds.**
 
 At Transflower, our mission is not simply to teach .NET.
 
-Our mission is to mentor students into becoming confident Software Engineers, Solution Architects, and AI Engineers who can build the next generation of intelligent enterprise applications.
+Our mission is to mentor students into becoming confident Software Engineers, Solution Architects and AI Engineers who can understand business problems and build the next generation of intelligent enterprise applications.
 
-##  The Road ahead
+**Learn. Apply. Build. Test. Deploy. Reflect. Repeat.**
 
-
-```text
-                    .NET DEVELOPER ROADMAP 2026
-          From Student → Professional → Solution Architect → AI
-
-                                 ┌───────────────┐
-                                 │   START HERE  │
-                                 │ Programming   │
-                                 │ Fundamentals  │
-                                 └───────┬───────┘
-                                         │
-                     ┌───────────────────┴───────────────────┐
-                     │                                       │
-             Problem Solving                         Computer Science
-          Logic • Algorithms                      OS • Networks • DBMS
-                     │                                       │
-                     └───────────────────┬───────────────────┘
-                                         │
-                                         ▼
-                              ┌─────────────────────┐
-                              │       C# 13         │
-                              │ OOP • LINQ • Async  │
-                              │ Delegates • Generics│
-                              │ Records • Pattern   │
-                              └──────────┬──────────┘
-                                         │
-                                         ▼
-                           ┌────────────────────────┐
-                           │     .NET 10 Runtime    │
-                           │ CLR • GC • NuGet       │
-                           │ Configuration • Logging│
-                           │ Dependency Injection   │
-                           └──────────┬─────────────┘
-                                      │
-        ┌─────────────────────────────┼────────────────────────────┐
-        │                             │                            │
-        ▼                             ▼                            ▼
- ┌─────────────┐             ┌────────────────┐          ┌──────────────────┐
- │ ASP.NET Core│             │ Minimal APIs   │          │ MVC / Razor      │
- │ Controllers │             │ REST APIs      │          │ Server Rendering │
- └──────┬──────┘             └────────┬───────┘          └────────┬─────────┘
-        │                             │                           │
-        └──────────────┬──────────────┴────────────────┬──────────┘
-                       ▼                               ▼
-               Authentication                   Authorization
-              JWT • OAuth2 • OIDC            Identity • Roles
-                       │
-                       ▼
-          ┌────────────────────────────────────────┐
-          │           Entity Framework Core        │
-          │ DbContext • LINQ • Migrations          │
-          │ Repository • Unit of Work              │
-          └──────────────────┬─────────────────────┘
-                             │
-                             ▼
-                  ┌────────────────────────┐
-                  │      SQL Server        │
-                  │ SQL • Indexing         │
-                  │ Procedures • Views     │
-                  │ Query Optimization     │
-                  └──────────┬─────────────┘
-                             │
-                             ▼
-              ┌────────────────────────────────┐
-              │ Distributed Application Design │
-              │ Clean Architecture             │
-              │ SOLID • DDD • CQRS             │
-              │ Repository • Unit Testing      │
-              └──────────┬─────────────────────┘
-                         │
-          ┌──────────────┼─────────────────────────────┐
-          │              │                             │
-          ▼              ▼                             ▼
- ┌─────────────┐  ┌────────────────┐         ┌─────────────────┐
- │ gRPC        │  │ RabbitMQ/Kafka │         │ SignalR         │
- │ High Speed  │  │ Messaging      │         │ Real-time Apps  │
- └──────┬──────┘  └────────┬───────┘         └────────┬────────┘
-        │                  │                          │
-        └──────────────────┴──────────────┬───────────┘
-                                          ▼
-                          ┌────────────────────────┐
-                          │     Cloud Native       │
-                          │ Docker • Kubernetes    │
-                          │ Azure • AWS            │
-                          │ Microservices          │
-                          └──────────┬─────────────┘
-                                     │
-                                     ▼
-                       ┌────────────────────────────┐
-                       │      DevOps & CI/CD        │
-                       │ Git • GitHub Actions       │
-                       │ Azure DevOps • Jenkins     │
-                       │ Terraform • Monitoring     │
-                       └──────────┬─────────────────┘
-                                  │
-          ┌───────────────────────┼────────────────────────┐
-          │                       │                        │
-          ▼                       ▼                        ▼
- ┌────────────────┐     ┌─────────────────┐      ┌─────────────────┐
- │ Redis Cache    │     │ Elasticsearch   │      │ Observability   │
- │ Performance    │     │ Search          │      │ OpenTelemetry   │
- └────────┬───────┘     └────────┬────────┘      └────────┬────────┘
-          └──────────────────────┼────────────────────────┘
-                                 ▼
-                     ┌──────────────────────────┐
-                     │ Frontend Integration     │
-                     │ HTML • CSS • JavaScript  │
-                     │ TypeScript • React       │
-                     │ Blazor (Optional)        │
-                     └──────────┬───────────────┘
-                                │
-                                ▼
-                  ┌────────────────────────────────┐
-                  │ AI-Powered .NET Applications   │
-                  │ Semantic Kernel                │
-                  │ Microsoft.Extensions.AI        │
-                  │ OpenAI APIs                    │
-                  │ Local LLMs                     │
-                  │ MCP Servers                    │
-                  │ RAG Applications               │
-                  │ AI Agents                      │
-                  └──────────┬─────────────────────┘
-                             │
-                             ▼
-                ┌────────────────────────────────┐
-                │ Enterprise Project Portfolio   │
-                │ Insurance System               │
-                │ ERP                            │
-                │ CRM                            │
-                │ Banking                        │
-                │ E-Commerce                     │
-                │ AI Assistant                   │
-                └──────────┬─────────────────────┘
-                           │
-                           ▼
-              ┌─────────────────────────────────┐
-              │       Career Progression        │
-              │ .NET Developer                  │
-              │ Senior Developer                │
-              │ Tech Lead                       │
-              │ Solution Architect              │
-              │ AI Solutions Architect          │
-              └─────────────────────────────────┘
-```
-
-### Learning Order
-
-1. Programming Fundamentals
-2. C# Language
-3. .NET Runtime & Dependency Injection
-4. ASP.NET Core
-5. REST APIs & Authentication
-6. Entity Framework Core + SQL Server
-7. Clean Architecture + SOLID + Design Patterns
-8. Distributed Systems (gRPC, RabbitMQ, SignalR)
-9. Docker + Kubernetes + Azure/AWS
-10. Git + DevOps + CI/CD
-11. React/TypeScript or Blazor
-12. AI Integration (Semantic Kernel, OpenAI, MCP, RAG, AI Agents)
-13. Build 5–10 production-grade projects
-14. Learn System Design (HLD & LLD)
-15. Grow toward Solution Architect and AI Solutions Architect
-
-This roadmap reflects the skills expected of modern .NET developers in 2026, progressing from strong programming fundamentals to cloud-native distributed systems and AI-enabled enterprise applications.
-
-### Tap your Potential.
-Welcome to Transflower.
+### Tap Your Potential. 🌱
+**Welcome to Transflower.**
