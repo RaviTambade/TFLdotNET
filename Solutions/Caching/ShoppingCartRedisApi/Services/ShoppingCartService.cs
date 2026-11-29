@@ -9,9 +9,7 @@ public class ShoppingCartService : IShoppingCartService
     private readonly IDistributedCache _cache;
     private readonly ILogger<ShoppingCartService> _logger;
 
-    public ShoppingCartService(
-        IDistributedCache cache,
-        ILogger<ShoppingCartService> logger)
+    public ShoppingCartService( IDistributedCache cache,ILogger<ShoppingCartService> logger)
     {
         _cache = cache;
         _logger = logger;
@@ -25,21 +23,15 @@ public class ShoppingCartService : IShoppingCartService
     public async Task<ShoppingCart> GetCartAsync(string userId)
     {
         var key = GetCartKey(userId);
-
         var cartData = await _cache.GetStringAsync(key);
-
         if (string.IsNullOrEmpty(cartData))
         {
             _logger.LogInformation("Cart not found in Redis");
 
-            return new ShoppingCart
-            {
-                UserId = userId
-            };
+            return new ShoppingCart {UserId = userId };
         }
 
         _logger.LogInformation("Cart loaded from Redis");
-
         return JsonSerializer.Deserialize<ShoppingCart>(cartData)!;
     }
 
@@ -47,8 +39,7 @@ public class ShoppingCartService : IShoppingCartService
     {
         var cart = await GetCartAsync(userId);
 
-        var existingItem = cart.Items
-            .FirstOrDefault(x => x.ProductId == item.ProductId);
+        var existingItem = cart.Items.FirstOrDefault(x => x.ProductId == item.ProductId);
 
         if (existingItem is not null)
         {
@@ -58,7 +49,6 @@ public class ShoppingCartService : IShoppingCartService
         {
             cart.Items.Add(item);
         }
-
         await SaveCartAsync(cart);
     }
 
@@ -66,8 +56,7 @@ public class ShoppingCartService : IShoppingCartService
     {
         var cart = await GetCartAsync(userId);
 
-        var item = cart.Items
-            .FirstOrDefault(x => x.ProductId == productId);
+        var item = cart.Items.FirstOrDefault(x => x.ProductId == productId);
 
         if (item is not null)
         {

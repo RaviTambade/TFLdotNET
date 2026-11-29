@@ -15,10 +15,7 @@ public class CRMAnalyticsService : ICRMAnalyticsService
 
     private const string CACHE_KEY = "CRM_ANALYTICS";
 
-    public CRMAnalyticsService(
-        IDistributedCache cache,
-        CRMRepository repository,
-        ILogger<CRMAnalyticsService> logger)
+    public CRMAnalyticsService(IDistributedCache cache, CRMRepository repository, ILogger<CRMAnalyticsService> logger)
     {
         _cache = cache;
         _repository = repository;
@@ -28,42 +25,31 @@ public class CRMAnalyticsService : ICRMAnalyticsService
     public async Task<CRMAnalytics> GetDashboardAnalyticsAsync()
     {
         // Check Redis Cache
-        var cachedData =
-            await _cache.GetStringAsync(CACHE_KEY);
+        var cachedData = await _cache.GetStringAsync(CACHE_KEY);
 
         if (!string.IsNullOrEmpty(cachedData))
         {
-            _logger.LogInformation(
-                "Analytics loaded from Redis Cache");
+            _logger.LogInformation("Analytics loaded from Redis Cache");
 
-            return JsonSerializer.Deserialize<CRMAnalytics>(
-                cachedData)!;
+            return JsonSerializer.Deserialize<CRMAnalytics>(cachedData)!;
         }
 
-        _logger.LogInformation(
-            "Analytics loaded from Database");
+        _logger.LogInformation("Analytics loaded from Database");
 
         // Simulate database fetch
-        var analytics =
-            await _repository.GetAnalyticsAsync();
+        var analytics = await _repository.GetAnalyticsAsync();
 
         // Serialize
-        var serializedData =
-            JsonSerializer.Serialize(analytics);
+        var serializedData =JsonSerializer.Serialize(analytics);
 
         // Cache options
         var options = new DistributedCacheEntryOptions
         {
-            AbsoluteExpirationRelativeToNow =
-                TimeSpan.FromMinutes(10)
+            AbsoluteExpirationRelativeToNow =TimeSpan.FromMinutes(10)
         };
 
         // Store in Redis
-        await _cache.SetStringAsync(
-            CACHE_KEY,
-            serializedData,
-            options);
-
+        await _cache.SetStringAsync( CACHE_KEY, serializedData, options);
         return analytics;
     }
 }

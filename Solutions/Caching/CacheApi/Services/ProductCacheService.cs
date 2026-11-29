@@ -12,10 +12,7 @@ public class ProductCacheService : IProductCacheService
 
     private const string CACHE_KEY = "PRODUCT_LIST";
 
-    public ProductCacheService(
-        IMemoryCache memoryCache,
-        ProductRepository repository,
-        ILogger<ProductCacheService> logger)
+    public ProductCacheService(IMemoryCache memoryCache, ProductRepository repository, ILogger<ProductCacheService> logger)
     {
         _memoryCache = memoryCache;
         _repository = repository;

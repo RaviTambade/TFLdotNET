@@ -9,8 +9,7 @@ public class AnalyticsController : ControllerBase
 {
     private readonly ICRMAnalyticsService _service;
 
-    public AnalyticsController(
-        ICRMAnalyticsService service)
+    public AnalyticsController(ICRMAnalyticsService service)
     {
         _service = service;
     }
@@ -18,8 +17,7 @@ public class AnalyticsController : ControllerBase
     [HttpGet("dashboard")]
     public async Task<IActionResult> GetDashboard()
     {
-        var analytics =
-            await _service.GetDashboardAnalyticsAsync();
+        var analytics = await _service.GetDashboardAnalyticsAsync();
 
         return Ok(analytics);
     }

@@ -24,9 +24,7 @@ public class ShoppingCartController : ControllerBase
     }
 
     [HttpPost("{userId}/items")]
-    public async Task<IActionResult> AddItem(
-        string userId,
-        CartItem item)
+    public async Task<IActionResult> AddItem(string userId, CartItem item)
     {
         await _cartService.AddItemAsync(userId, item);
 
@@ -34,12 +32,9 @@ public class ShoppingCartController : ControllerBase
     }
 
     [HttpDelete("{userId}/items/{productId}")]
-    public async Task<IActionResult> RemoveItem(
-        string userId,
-        int productId)
+    public async Task<IActionResult> RemoveItem(string userId, int productId)
     {
         await _cartService.RemoveItemAsync(userId, productId);
-
         return Ok("Item removed");
     }
 
@@ -47,7 +42,6 @@ public class ShoppingCartController : ControllerBase
     public async Task<IActionResult> ClearCart(string userId)
     {
         await _cartService.ClearCartAsync(userId);
-
         return Ok("Cart cleared");
     }
 }
