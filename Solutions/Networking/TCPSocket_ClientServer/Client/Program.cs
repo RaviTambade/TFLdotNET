@@ -3,6 +3,13 @@ using System.Net;
 using System.Net.Sockets;
 using System.Text;
 
+//Online Communication
+//state less communication----web api
+//state full communication----sockets (GRPC)
+
+//offline Communiction
+//kafka
+
 namespace ClientServer
 {
     public class Client

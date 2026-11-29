@@ -23,8 +23,7 @@ class Program
                 Console.WriteLine("Client Connected!");
 
                 // Create new thread for each client
-                Thread clientThread =
-                    new Thread(HandleClient);
+                Thread clientThread =new Thread(HandleClient);
 
                 clientThread.Start(client);
             }
