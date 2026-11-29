@@ -26,7 +26,7 @@ Or:
 > "Where is my order?"
 
 Or:
-
+git 
 > "Can I return my product?"
 
 This creates a new opportunity. Instead of replacing the existing e-commerce platform, we extend it with an **AI-powered conversational interface**. The AI becomes a new consumer of existing business capabilities.
