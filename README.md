@@ -19,7 +19,7 @@ This repository is **not just code** — it’s a **journey**. A space to explor
 
 .NET has grown into a powerful, versatile ecosystem trusted by small teams and enterprises alike.
 
-With .NET 10, we are stepping into an even stronger era of modern software development:
+With .NET 11, we are stepping into an even stronger era of modern software development:
 
 - Next-Level Performance with faster runtime, improved JIT, and smarter memory management
 - Advanced Language Features from C# 14 & F# latest enhancements
@@ -50,7 +50,17 @@ As you move forward, we’ll cover:
 
 ## Join the Journey
 
-This repository is alive and growing with every workshop and mentoring batch. If you’re learning from this — you’re part of the story. Let’s build. Let’s share. Let’s ship.
+Frameworks make development faster.
+
+Architecture makes solutions sustainable.
+
+Fundamentals make engineers independent.
+
+AI amplifies engineering capability.
+
+Don't just learn .NET 11. Understand the engineering principles that will remain valuable even when .NET 12, 13 or 20 arrives. Learn the fundamentals. Understand the architecture. Master the tools. Build with AI.
+
+Technology changes. Engineering thinking compounds.
 
 You are not alone on this path. I am walking with you.
 
