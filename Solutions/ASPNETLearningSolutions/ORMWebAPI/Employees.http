@@ -1,0 +1,30 @@
+@baseUrl = http://localhost:5000
+
+### List employees
+GET {{baseUrl}}/api/employees
+
+### Get employee by ID (also try an unknown ID for 404)
+GET {{baseUrl}}/api/employees/1
+
+### Create employee
+POST {{baseUrl}}/api/employees
+Content-Type: application/json
+
+{
+  "empName": "Asha Patel",
+  "email": "asha.patel@example.com",
+  "city": "Pune"
+}
+
+### Update employee
+PUT {{baseUrl}}/api/employees/1
+Content-Type: application/json
+
+{
+  "empName": "Asha Patel",
+  "email": "asha.patel@example.com",
+  "city": "Mumbai"
+}
+
+### Delete employee
+DELETE {{baseUrl}}/api/employees/1
